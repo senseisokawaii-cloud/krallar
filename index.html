@@ -11,8 +11,8 @@
     --panel:rgba(8,10,18,.72);
   }
   *{box-sizing:border-box}
-  html,body{margin:0;background:transparent;color:#fff;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;overflow:hidden}
-  body.onizleme{background:#0b0b10;overflow:auto}
+  html,body{margin:0;background:#000;color:#fff;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;overflow:hidden}
+  body.onizleme{overflow:auto}
   .sahne{display:grid;grid-template-columns:1fr 1fr;gap:2vw;padding:1.6vw;width:100%}
   .taraf{background:transparent;padding:.6vw;position:relative}
     .baslik{display:flex;align-items:center;justify-content:center;gap:1vw;font-weight:900;font-size:3.4vw;letter-spacing:.08em;margin:0 0 1.2vw;text-transform:uppercase;line-height:1}
@@ -76,10 +76,9 @@
   @keyframes parla{0%{background:var(--p);transform:translateX(-1vw)}100%{background:transparent;transform:none}}
 
   /* baglanti durumu */
-  .durum{position:fixed;right:1vw;bottom:1vw;font-size:1.4vw;padding:.4vw 1vw;border-radius:99px;background:rgba(0,0,0,.7);display:flex;align-items:center;gap:.6vw}
-  .durum i{width:1vw;height:1vw;border-radius:50%;background:#f44;display:inline-block}
+  .durum{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;padding:6px 12px;border-radius:99px;background:#0f121a;border:1px solid #39405a;margin-bottom:12px}
+  .durum i{width:10px;height:10px;border-radius:50%;background:#f44;display:inline-block}
   .durum.bagli i{background:#3f6}
-  body.yayin .durum.bagli{display:none}
 
   /* test paneli */
   .panel{margin:1.5vw;padding:16px;border-radius:14px;background:#171a24;border:1px solid #2b3145;font-size:15px;color:#e6e8f0}
@@ -109,10 +108,10 @@
     <ol class="liste" id="arti-liste" start="2"></ol>
   </section>
 </main>
-<div class="durum" id="durum" role="status"><i></i><span>TikFinity'ye bağlanıyor…</span></div>
 
 <section class="panel" aria-label="Test paneli">
   <h2>Test paneli</h2>
+  <div class="durum" id="durum" role="status"><i></i><span>TikFinity'ye bağlanıyor…</span></div>
   <p>Yayında gizlemek için adresin sonuna <b>?yayin</b> ekle. Gerçek hediyeler TikFinity'den otomatik gelir.</p>
   <div class="grup">
     <label for="kisi">İzleyici</label>
