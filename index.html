@@ -29,7 +29,7 @@
   .arti .avatarCerceve img,.arti .avatarCerceve .harf{animation-duration:3s}
   @keyframes don{to{transform:rotate(360deg)}} @keyframes ters{to{transform:rotate(-360deg)}}
   .harf{display:flex;align-items:center;justify-content:center}
-  .birinci .ad{font-size:30px;font-weight:900;margin-top:6px;max-width:180px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-shadow:0 3px 0 #000,0 0 10px #000}
+  .birinci .ad{font-size:32px;font-weight:900;margin-top:6px;max-width:180px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-shadow:0 3px 0 #000,0 0 10px #000}
   .birinci .puan{font-size:28px;font-weight:900;line-height:1.1;text-shadow:0 3px 0 #000,0 0 10px #000}
   .eksi .birinci .puan{color:var(--ice1)} .arti .birinci .puan{color:var(--fire1)}
   .birinci.bos .ad{opacity:.5;font-size:24px}
@@ -44,7 +44,7 @@
   @keyframes dus{0%{transform:translateY(0) rotate(0);opacity:0}10%{opacity:1}100%{transform:translateY(250px) rotate(180deg);opacity:0}}
 
   .liste{display:flex;flex-direction:column;gap:6px;margin:6px 0 0;padding:0;list-style:none;min-width:0}
-  .satir{display:grid;grid-template-columns:30px 50px minmax(0,1fr) auto;align-items:center;gap:10px;height:52px;padding:0 6px;border-radius:12px}
+  .satir{display:grid;grid-template-columns:30px 50px minmax(0,1fr);align-items:center;gap:10px;height:52px;padding:0 6px;border-radius:12px}
   .satir .sira{font-size:28px;font-weight:900;text-align:center;opacity:.9;text-shadow:0 2px 0 #000}
   .satir img,.satir .harf{width:50px;height:50px;border-radius:50%;object-fit:cover;border:3px solid rgba(255,255,255,.4);background:#222}
   .satir .ad{font-size:28px;font-weight:800;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-shadow:0 2px 0 #000,0 0 8px #000}
@@ -197,18 +197,18 @@
       if (sirali[0]) {
         var x = sirali[0];
         ilk.className = "birinci" + (yeniBirinci ? " yeni" : "");
-        ilk.innerHTML = efekt(yon) + '<div class="tac">1. KRAL</div><div class="avatarCerceve">' + avatar(x.o, "50px") + '</div><div class="ad">' + esc(x.o.isim) + '</div><div class="puan">' + x.p.toLocaleString("tr-TR") + '</div>';
+        ilk.innerHTML = efekt(yon) + '<div class="tac">1. KRAL</div><div class="avatarCerceve">' + avatar(x.o, "50px") + '</div><div class="ad">' + esc(x.o.isim) + '</div>';
       } else {
         ilk.className = "birinci bos";
-        ilk.innerHTML = efekt(yon) + '<div class="tac">1. KRAL</div><div class="avatarCerceve"><div class="harf" style="background:#333"></div></div><div class="ad">Taht boş</div><div class="puan">&nbsp;</div>';
+        ilk.innerHTML = efekt(yon) + '<div class="tac">1. KRAL</div><div class="avatarCerceve"><div class="harf" style="background:#333"></div></div><div class="ad">Taht boş</div>';
       }
       var ul = document.getElementById(yon + "-liste"), h = "";
       for (var i = 1; i < 5; i++) {
         var y = sirali[i];
-        if (!y) { h += '<li class="satir bos"><span class="sira">' + (i + 1) + '</span><div class="harf" style="background:#333"></div><span class="ad">—</span><span class="puan"></span></li>'; continue; }
+        if (!y) { h += '<li class="satir bos"><span class="sira">' + (i + 1) + '</span><div class="harf" style="background:#333"></div><span class="ad">—</span></li>'; continue; }
         var eskiSira = eski.indexOf(y.id);
         var yukseldi = eskiSira === -1 || eskiSira > i;
-        h += '<li class="satir' + (yukseldi ? " yukseldi" : "") + '"><span class="sira">' + (i + 1) + '</span>' + avatar(y.o, "22px") + '<span class="ad">' + esc(y.o.isim) + '</span><span class="puan">' + y.p.toLocaleString("tr-TR") + '</span></li>';
+        h += '<li class="satir' + (yukseldi ? " yukseldi" : "") + '"><span class="sira">' + (i + 1) + '</span>' + avatar(y.o, "22px") + '<span class="ad">' + esc(y.o.isim) + '</span></li>';
       }
       ul.innerHTML = h;
       onceki[yon] = sirali.map(function(x){ return x.id; });
