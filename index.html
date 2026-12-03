@@ -189,9 +189,7 @@
     <button class="b-sil" id="sifirla">Listeyi sıfırla</button>
   </div>
   <div class="grup">
-    <button class="b-arti" data-h="Heart Me" data-j="1" style="background:#ff8fc8">Beni Sev (Hayran Sürprizi)</button>
-    <button class="b-notr" id="mcTest">Minecraft bağlantı testi</button>
-    <button class="b-sil" id="hayranSifirla">Hayran listesini sıfırla</button>
+    <span style="color:#a8aec2;font-size:13px">Hayran Sürprizi kasası artık ayrı sayfada.</span>
   </div>
 </section>
 
@@ -237,7 +235,6 @@
   // Kombolar: ayni kisinin ayni hediyesi icin artan farki say
   var kombo = {};
   function hediyeGeldi(d){
-    if (HAYRAN.indexOf(String(d.giftName || "").toLowerCase().trim()) >= 0) hayranGeldi(d);
     var id = d.uniqueId || d.userId || d.nickname || "?";
     var isim = d.nickname || d.uniqueId || "?";
     var foto = d.profilePictureUrl || (d.userDetails && d.userDetails.profilePictureUrls && d.userDetails.profilePictureUrls[0]) || "";
@@ -393,8 +390,6 @@
     }, 6200);
     setTimeout(function(){ kasa.classList.remove("acik"); setTimeout(kasaAc, 500); }, 10200);
   }
-  document.getElementById("mcTest").addEventListener("click", function(){ mcKomut("function parkur:test/baglanti"); });
-  document.getElementById("hayranSifirla").addEventListener("click", function(){ gorulen = {}; try { localStorage.removeItem("hayran_v1"); } catch (e) {} });
 
   // ---- TikFinity baglantisi ----
   var durum = document.getElementById("durum");
