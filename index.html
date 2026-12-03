@@ -27,9 +27,9 @@
   .eksi .birinci .tac{background:var(--ice1)} .arti .birinci .tac{background:var(--fire1)}
   .avatarCerceve{position:relative;width:118px;height:118px;border-radius:50%;padding:6px}
   .eksi .avatarCerceve{background:conic-gradient(var(--ice3),var(--ice2),var(--ice1),var(--ice3));animation:don 6s linear infinite;box-shadow:0 0 22px rgba(127,227,255,.6)}
-  .arti .avatarCerceve{background:conic-gradient(var(--fire1),var(--fire3),var(--fire2),var(--fire1));animation:don 3s linear infinite;box-shadow:0 0 22px rgba(255,140,40,.7)}
+  .arti .avatarCerceve{background:conic-gradient(var(--fire1),var(--fire3),var(--fire2),var(--fire1));animation:don 5s linear infinite;box-shadow:0 0 22px rgba(255,140,40,.7)}
   .avatarCerceve img,.avatarCerceve .harf{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block;background:#222;animation:ters 6s linear infinite}
-  .arti .avatarCerceve img,.arti .avatarCerceve .harf{animation-duration:3s}
+  .arti .avatarCerceve img,.arti .avatarCerceve .harf{animation-duration:5s}
   @keyframes don{to{transform:rotate(360deg)}} @keyframes ters{to{transform:rotate(-360deg)}}
   .harf{display:flex;align-items:center;justify-content:center}
   .birinci .ad{font-size:32px;font-weight:800;letter-spacing:.01em;margin-top:6px;max-width:180px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-shadow:0 3px 0 #000,0 0 10px #000}
@@ -41,9 +41,9 @@
 
   .alevler,.buz{position:absolute;inset:-10px -20px;z-index:-1;pointer-events:none;overflow:hidden}
   .alev{display:none}
-  .kivilcim{position:absolute;bottom:0;width:8px;height:8px;border-radius:50%;background:var(--fire1);box-shadow:0 0 8px var(--fire2);animation:yuksel linear infinite;opacity:0}
+  .kivilcim{position:absolute;bottom:0;width:8px;height:8px;border-radius:50%;background:var(--fire1);animation:yuksel linear infinite;opacity:0}
   @keyframes yuksel{0%{transform:translateY(0);opacity:0}15%{opacity:1}100%{transform:translateY(-230px) translateX(14px);opacity:0}}
-  .kar{position:absolute;top:-14px;color:#E8FBFF;font-size:19px;line-height:1;text-shadow:0 0 6px var(--ice1);animation:dus linear infinite;opacity:0}
+  .kar{position:absolute;top:-14px;color:#E8FBFF;font-size:19px;line-height:1;animation:dus linear infinite;opacity:0}
   @keyframes dus{0%{transform:translateY(0) rotate(0);opacity:0}10%{opacity:1}100%{transform:translateY(250px) rotate(180deg);opacity:0}}
 
   .liste{display:flex;flex-direction:column;gap:6px;margin:6px 0 0;padding:0;list-style:none;min-width:0}
@@ -77,14 +77,14 @@
   .aura{position:absolute;left:50%;top:50%;width:210px;height:210px;transform:translate(-50%,-50%);z-index:-1;pointer-events:none}
   .arti .aura{background:radial-gradient(circle,rgba(255,220,90,.75) 0%,rgba(255,110,20,.5) 38%,rgba(255,40,20,.18) 55%,transparent 70%);animation:alevNefes .9s ease-in-out infinite alternate}
   .eksi .aura{background:radial-gradient(circle,rgba(225,250,255,.7) 0%,rgba(110,210,255,.45) 38%,rgba(40,120,255,.18) 55%,transparent 70%);animation:buzNefes 2.4s ease-in-out infinite alternate}
-  @keyframes alevNefes{from{transform:translate(-50%,-50%) scale(.95);filter:blur(4px)}to{transform:translate(-50%,-50%) scale(1.08);filter:blur(7px)}}
+  @keyframes alevNefes{from{transform:translate(-50%,-50%) scale(.95)}to{transform:translate(-50%,-50%) scale(1.08)}}
   @keyframes buzNefes{from{transform:translate(-50%,-50%) scale(.97);opacity:.75}to{transform:translate(-50%,-50%) scale(1.05);opacity:1}}
-  .dil{position:absolute;left:50%;top:50%;width:34px;height:62px;margin:-31px 0 0 -17px;border-radius:50% 50% 50% 50%/65% 65% 35% 35%;background:radial-gradient(ellipse at 50% 85%,#fff6b0 0%,#ffb12a 35%,#ff4a1a 65%,transparent 75%);filter:blur(1.5px);transform-origin:50% 50%}
+  .dil{position:absolute;left:50%;top:50%;width:34px;height:62px;margin:-31px 0 0 -17px;border-radius:50% 50% 50% 50%/65% 65% 35% 35%;background:radial-gradient(ellipse at 50% 85%,#fff6b0 0%,#ffb12a 35%,#ff4a1a 65%,transparent 75%);transform-origin:50% 50%}
   .dil b{display:block;width:100%;height:100%;border-radius:inherit;background:inherit;animation:dilTitre .5s ease-in-out infinite alternate}
   @keyframes dilTitre{from{transform:scaleY(.8) scaleX(1.1)}to{transform:scaleY(1.18) scaleX(.85)}}
-  .kristal{position:absolute;left:50%;top:50%;width:14px;height:44px;margin:-22px 0 0 -7px;background:linear-gradient(180deg,#ffffff,#9fe6ff 45%,rgba(60,150,255,.2));clip-path:polygon(50% 0,100% 45%,50% 100%,0 45%);filter:drop-shadow(0 0 6px rgba(127,227,255,.9))}
+  .kristal{position:absolute;left:50%;top:50%;width:14px;height:44px;margin:-22px 0 0 -7px;background:linear-gradient(180deg,#ffffff,#9fe6ff 45%,rgba(60,150,255,.2));clip-path:polygon(50% 0,100% 45%,50% 100%,0 45%)}
   .kristalHalka{position:absolute;inset:0;animation:simgeDon 14s linear infinite}
-  .sis{position:absolute;inset:20px;border-radius:50%;box-shadow:0 0 30px 10px rgba(200,245,255,.35) inset;animation:buzNefes 3s ease-in-out infinite alternate}
+  .sis{display:none}
   /* ---- Ek animasyonlar ---- */
   .avatarSar{position:relative;margin-top:22px;animation:suz 3.2s ease-in-out infinite}
   @keyframes suz{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
@@ -94,9 +94,9 @@
   .halka{position:absolute;inset:-4px;border-radius:50%;pointer-events:none;animation:nabiz 2s ease-in-out infinite}
   .eksi .halka{box-shadow:0 0 0 3px rgba(127,227,255,.5),0 0 26px rgba(127,227,255,.6)}
   .arti .halka{box-shadow:0 0 0 3px rgba(255,170,60,.55),0 0 26px rgba(255,120,40,.7)}
-  @keyframes nabiz{0%,100%{transform:scale(1);opacity:.7}50%{transform:scale(1.08);opacity:1}}
+  @keyframes nabiz{0%,100%{opacity:.6}50%{opacity:1}}
   .baslik{font-weight:800;font-size:34px;letter-spacing:.04em}
-  .baslik span{display:inline-block;animation:baslikNefes 2.6s ease-in-out infinite}
+  .baslik span{display:inline-block}
   .eksi .baslik{color:#DFF8FF;text-shadow:0 3px 0 #000,0 0 6px #000,0 0 18px rgba(80,190,255,.9)}
   .arti .baslik{color:#FFE9A8;text-shadow:0 3px 0 #000,0 0 6px #000,0 0 18px rgba(255,120,30,.9)}
   .baslik svg{animation:simgeDon 6s linear infinite}
@@ -126,6 +126,28 @@
   .satir.hareket img,.satir.hareket .harf{animation:satirDon .6s ease}
   @keyframes satirZipla{0%{transform:scale(1)}40%{transform:scale(1.07)}100%{transform:scale(1)}}
   @keyframes satirDon{0%{transform:rotate(0)}50%{transform:rotate(-12deg) scale(1.15)}100%{transform:rotate(0)}}
+
+  /* ---- Hayran Surprizi (kasa) ---- */
+  .sahne{position:relative}
+  .kasa{position:absolute;inset:0;background:rgba(0,0,0,.92);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;z-index:20;opacity:0;pointer-events:none;transition:opacity .35s}
+  .kasa.acik{opacity:1}
+  .kasa .ust{font-size:30px;font-weight:800;color:#FFD6EC;text-shadow:0 3px 0 #000,0 0 16px rgba(255,80,170,.9);text-align:center;max-width:1000px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .kasa .ust b{color:#fff}
+  .serit{position:relative;width:1020px;height:170px;overflow:hidden;border-radius:16px;border:3px solid rgba(255,255,255,.15);background:#0b0d14}
+  .serit::before,.serit::after{content:"";position:absolute;top:0;bottom:0;width:120px;z-index:2;pointer-events:none}
+  .serit::before{left:0;background:linear-gradient(90deg,#0b0d14,transparent)}
+  .serit::after{right:0;background:linear-gradient(270deg,#0b0d14,transparent)}
+  .isaret{position:absolute;left:50%;top:-4px;bottom:-4px;width:4px;margin-left:-2px;background:#FFD24A;box-shadow:0 0 14px #FFD24A;z-index:3}
+  .isaret::before,.isaret::after{content:"";position:absolute;left:50%;margin-left:-10px;border:10px solid transparent}
+  .isaret::before{top:0;border-top-color:#FFD24A}
+  .isaret::after{bottom:0;border-bottom-color:#FFD24A}
+  .kartlar{position:absolute;left:0;top:10px;display:flex;gap:10px;will-change:transform}
+  .kart{flex:none;width:150px;height:150px;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:linear-gradient(180deg,#1d2232,#12151f);border-bottom:8px solid var(--r);box-shadow:inset 0 -40px 40px -30px var(--r)}
+  .kart .ik{font-size:52px;line-height:1;font-weight:900;color:var(--r);text-shadow:0 3px 0 #000}
+  .kart .et{font-size:20px;font-weight:800;color:#fff;text-shadow:0 2px 0 #000}
+  .kart.kazanan{animation:kazan .6s ease 3;box-shadow:0 0 0 4px var(--r),0 0 40px var(--r),inset 0 -40px 40px -30px var(--r)}
+  @keyframes kazan{0%,100%{transform:scale(1)}50%{transform:scale(1.1)}}
+  .kasa .sonuc{font-size:34px;font-weight:900;min-height:40px;text-shadow:0 3px 0 #000,0 0 14px #000}
   @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 </head>
@@ -141,6 +163,7 @@
     <div class="govde"><div class="birinci" id="arti-1"></div>
     <ol class="liste" id="arti-liste" start="2"></ol></div>
   </section>
+<div class="kasa" id="kasa" aria-live="polite"><div class="ust" id="kasaUst"></div><div class="serit"><div class="isaret"></div><div class="kartlar" id="kartlar"></div></div><div class="sonuc" id="kasaSonuc"></div></div>
 </main></div>
 
 <section class="panel" aria-label="Test paneli">
@@ -164,6 +187,11 @@
     <button class="b-arti" data-h="Hand Hearts" data-j="100">Elle Kalp (+5)</button>
     <button class="b-notr" data-h="Doughnut" data-j="30">Donut (sayılmaz)</button>
     <button class="b-sil" id="sifirla">Listeyi sıfırla</button>
+  </div>
+  <div class="grup">
+    <button class="b-arti" data-h="Heart Me" data-j="1" style="background:#ff8fc8">Beni Sev (Hayran Sürprizi)</button>
+    <button class="b-notr" id="mcTest">Minecraft bağlantı testi</button>
+    <button class="b-sil" id="hayranSifirla">Hayran listesini sıfırla</button>
   </div>
 </section>
 
@@ -209,6 +237,7 @@
   // Kombolar: ayni kisinin ayni hediyesi icin artan farki say
   var kombo = {};
   function hediyeGeldi(d){
+    if (HAYRAN.indexOf(String(d.giftName || "").toLowerCase().trim()) >= 0) hayranGeldi(d);
     var id = d.uniqueId || d.userId || d.nickname || "?";
     var isim = d.nickname || d.uniqueId || "?";
     var foto = d.profilePictureUrl || (d.userDetails && d.userDetails.profilePictureUrls && d.userDetails.profilePictureUrls[0]) || "";
@@ -237,7 +266,7 @@
   function aura(yon){
     var h = '<div class="aura">';
     if (yon === "arti") {
-      for (var k = 0; k < 10; k++) h += '<span class="dil" style="transform:rotate(' + (k * 36) + 'deg) translateY(-78px)"><b style="animation-delay:-' + (k * .13).toFixed(2) + 's;animation-duration:' + (.4 + (k % 3) * .12).toFixed(2) + 's"></b></span>';
+      for (var k = 0; k < 7; k++) h += '<span class="dil" style="transform:rotate(' + Math.round(k * 51.4) + 'deg) translateY(-78px)"><b style="animation-delay:-' + (k * .13).toFixed(2) + 's;animation-duration:' + (.4 + (k % 3) * .12).toFixed(2) + 's"></b></span>';
     } else {
       h += '<div class="sis"></div><div class="kristalHalka">';
       for (var k2 = 0; k2 < 8; k2++) h += '<span class="kristal" style="transform:rotate(' + (k2 * 45) + 'deg) translateY(-82px)"></span>';
@@ -249,11 +278,11 @@
     var h = "";
     if (yon === "arti") {
       h += '<div class="alevler"><div class="alev"></div><div class="alev"></div><div class="alev"></div><div class="alev"></div>';
-      for (var i = 0; i < 18; i++) h += '<span class="kivilcim" style="left:' + (4 + i * 5.3) + '%;animation-duration:' + (1.6 + (i % 4) * .5) + 's;animation-delay:-' + (i * .37) + 's"></span>';
+      for (var i = 0; i < 7; i++) h += '<span class="kivilcim" style="left:' + (8 + i * 13) + '%;animation-duration:' + (1.6 + (i % 4) * .5) + 's;animation-delay:-' + (i * .37) + 's"></span>';
       h += '</div>';
     } else {
       h += '<div class="buz">';
-      for (var j = 0; j < 16; j++) h += '<span class="kar" style="left:' + (3 + j * 6) + '%;animation-duration:' + (3 + (j % 3)) + 's;animation-delay:-' + (j * .6) + 's">❄</span>';
+      for (var j = 0; j < 7; j++) h += '<span class="kar" style="left:' + (6 + j * 14) + '%;animation-duration:' + (3 + (j % 3)) + 's;animation-delay:-' + (j * .6) + 's">❄</span>';
       h += '</div>';
     }
     return h;
@@ -297,6 +326,75 @@
       hareket[yon] = null;
     });
   }
+
+
+  // ---- Hayran Surprizi: hayran kulubune ilk kez katilana sansli etki ----
+  var MC = "http://127.0.0.1:4567/v1/server/exec";
+  function mcKomut(cmd){
+    try {
+      fetch(MC, { method: "POST", mode: "no-cors", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body: "command=" + encodeURIComponent(cmd) }).catch(function(){});
+    } catch (e) {}
+  }
+  var SANS = [
+    { ik: "+5", ad: "+5 LEVEL", r: "#FFD24A", f: "arti5", w: 6 },
+    { ik: "+1", ad: "+1 LEVEL", r: "#5EE08A", f: "arti1", w: 18 },
+    { ik: "−1", ad: "-1 LEVEL", r: "#8FA3C0", f: "eksi1", w: 18 },
+    { ik: "−5", ad: "-5 LEVEL", r: "#FF4D4D", f: "eksi5", w: 6 },
+    { ik: "1×", ad: "YUMRUK", r: "#5AA9FF", f: "ok", w: 20 },
+    { ik: "10×", ad: "10 YUMRUK", r: "#B07CFF", f: "yumruk10", w: 16 },
+    { ik: "TNT", ad: "TNT", r: "#FF8A1F", f: "ok5", w: 16 }
+  ];
+  function sansSec(){
+    var t = 0; SANS.forEach(function(x){ t += x.w; });
+    var r = Math.random() * t;
+    for (var i = 0; i < SANS.length; i++) { r -= SANS[i].w; if (r < 0) return SANS[i]; }
+    return SANS[0];
+  }
+  var HAYRAN = ["heart me", "beni sev"];
+  var gorulen = {};
+  try { gorulen = JSON.parse(localStorage.getItem("hayran_v1") || "{}") || {}; } catch (e) {}
+  var kasaSira = [], kasaMesgul = false;
+  function hayranGeldi(d){
+    var id = String(d.uniqueId || d.nickname || "");
+    if (!id || gorulen[id]) return;
+    gorulen[id] = Date.now();
+    try { localStorage.setItem("hayran_v1", JSON.stringify(gorulen)); } catch (e) {}
+    kasaSira.push({ id: id, isim: d.nickname || id });
+    if (!kasaMesgul) kasaAc();
+  }
+  function kartHTML(x, kazanan){
+    return '<div class="kart' + (kazanan ? " kazanan" : "") + '" style="--r:' + x.r + '"><div class="ik">' + x.ik + '</div><div class="et">' + x.ad + '</div></div>';
+  }
+  function kasaAc(){
+    var is = kasaSira.shift();
+    if (!is) { kasaMesgul = false; return; }
+    kasaMesgul = true;
+    var kazanan = sansSec(), HEDEF = 42, h = "";
+    var kartlar = [];
+    for (var i = 0; i < 50; i++) kartlar.push(i === HEDEF ? kazanan : SANS[Math.floor(Math.random() * SANS.length)]);
+    kartlar.forEach(function(x){ h += kartHTML(x, false); });
+    var kasa = document.getElementById("kasa"), el = document.getElementById("kartlar");
+    document.getElementById("kasaUst").innerHTML = '<b>' + esc(is.isim) + '</b> hayran kulübüne katıldı ❤ Hayran Sürprizi!';
+    document.getElementById("kasaSonuc").textContent = "";
+    el.style.transition = "none"; el.style.transform = "translateX(0)"; el.innerHTML = h;
+    kasa.classList.add("acik");
+    var genis = 160, merkez = 510, sap = Math.round((Math.random() - .5) * 100);
+    var son = -(HEDEF * genis + 75 - merkez + sap);
+    requestAnimationFrame(function(){ requestAnimationFrame(function(){
+      el.style.transition = "transform 6s cubic-bezier(.08,.6,.1,1)";
+      el.style.transform = "translateX(" + son + "px)";
+    }); });
+    setTimeout(function(){
+      el.children[HEDEF].classList.add("kazanan");
+      var so = document.getElementById("kasaSonuc");
+      so.textContent = kazanan.ad + "!"; so.style.color = kazanan.r;
+      var guvenliIsim = String(is.id).replace(/[^A-Za-z0-9._]/g, "") || "hayran";
+      mcKomut('function parkur:tt/' + kazanan.f + ' {isim:"' + guvenliIsim + '"}');
+    }, 6200);
+    setTimeout(function(){ kasa.classList.remove("acik"); setTimeout(kasaAc, 500); }, 10200);
+  }
+  document.getElementById("mcTest").addEventListener("click", function(){ mcKomut("function parkur:test/baglanti"); });
+  document.getElementById("hayranSifirla").addEventListener("click", function(){ gorulen = {}; try { localStorage.removeItem("hayran_v1"); } catch (e) {} });
 
   // ---- TikFinity baglantisi ----
   var durum = document.getElementById("durum");
