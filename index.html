@@ -202,7 +202,7 @@
   var ARTI = ["finger heart","kore kalbi","parmak kalp","perfume","parfüm","parfum","hand hearts","hand heart","elle kalp","ellerle kalp","el kalbi"];
   var NOTR = ["doughnut","donut","çörek","heart me","beni sev"];
   var ANAHTAR = "krallar_v1";
-  var YENI_YAYIN_MS = 3 * 60 * 60 * 1000;
+  var YENI_YAYIN_MS = 60 * 60 * 1000; // 1 saat hediye gelmezse yeni yayin sayilir, liste sifirlanir
 
   var params = new URLSearchParams(location.search);
   if (params.has("yayin")) document.body.classList.add("yayin");
@@ -228,6 +228,8 @@
 
   function ekle(id, isim, foto, yon, puan){
     if (!yon || puan <= 0) return;
+    // Sayfa yayinlar arasi acik kaldiysa: uzun aradan sonraki ilk hediyede liste temizlenir
+    if (Date.now() - (veri.son || 0) > YENI_YAYIN_MS) { veri = { oyuncular: {}, son: Date.now() }; onceki = { eksi: [], arti: [] }; }
     var o = veri.oyuncular[id] || (veri.oyuncular[id] = { isim: isim, foto: foto, eksi: 0, arti: 0 });
     o.isim = isim || o.isim; if (foto) o.foto = foto;
     o[yon] += puan;
